@@ -36,7 +36,7 @@ Total: **39,796** lines of code across **263** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 165,536 · **Forks**: 30,342 · **Open issues**: 7,928 · **Contributors**: 588
+- **Stars**: 165,539 · **Forks**: 30,331 · **Open issues**: 7,928 · **Contributors**: 588
 
 ## Totals (cumulative)
 
@@ -46,12 +46,12 @@ Total: **39,796** lines of code across **263** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 7 | 0 | 2 | 0 |
-| last60d | 2026-10-30 | 0 | 0 | 9 | 0 | 4 | 0 |
-| 90d | 2026-09-30 | 0 | 0 | 11 | 0 | 6 | 0 |
-| last180d | 2026-07-02 | 0 | 0 | 22 | 3 | 15 | 0 |
-| 360d | 2026-01-03 | 0 | 2 | 31 | 25 | 49 | 0 |
-| last720d | 2025-01-08 | 1 | 16 | 45 | 72 | 159 | 0 |
+| 30d | 2026-11-30 | 0 | 0 | 7 | 0 | 2 | 0 |
+| last60d | 2026-10-31 | 0 | 0 | 8 | 0 | 2 | 0 |
+| 90d | 2026-10-01 | 0 | 0 | 11 | 0 | 6 | 0 |
+| last180d | 2026-07-03 | 0 | 0 | 22 | 3 | 15 | 0 |
+| 360d | 2026-01-04 | 0 | 2 | 31 | 25 | 47 | 0 |
+| last720d | 2025-01-09 | 1 | 16 | 45 | 72 | 159 | 0 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for stable-diffusion-webui lives in the [x-cmd/install](https:/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:09:51Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:13:40Z._

@@ -7,7 +7,7 @@ about:
   latestVersion: "v1.10.1"
   latestRelease: "v1.10.1"
   latestPrerelease: "v1.10.0-RC"
-  collectedAt: 2027-01-01T06:43:05Z
+  collectedAt: 2027-01-02T06:06:13Z
 timeline:
   created: 2022-08-22
   lastCommit: 2024-07-27
@@ -15,9 +15,9 @@ timeline:
   lastRelease: 2025-02-09
   lastPrerelease: 2024-07-06
 popularity:
-  star: 165529
+  star: 165534
   watcher: 1253
-  fork: 30324
+  fork: 30321
   release: 27
   contributor: 588
   pullRequest: 3378
@@ -32,7 +32,7 @@ language:
 totalBytes: 2104472
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 0
     openPR: 7
@@ -40,7 +40,7 @@ recent:
     openIssue: 3
     commit: 0
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 0
     openPR: 7
@@ -48,7 +48,7 @@ recent:
     openIssue: 3
     commit: 0
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 0
     openPR: 11
@@ -56,26 +56,26 @@ recent:
     openIssue: 7
     commit: 0
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
     mergedPR: 0
     openPR: 22
     closedIssue: 3
-    openIssue: 16
+    openIssue: 15
     commit: 0
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 0
     mergedPR: 2
     openPR: 30
-    closedIssue: 24
+    closedIssue: 23
     openIssue: 48
     commit: 0
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 1
     mergedPR: 16
-    openPR: 44
+    openPR: 43
     closedIssue: 72
     openIssue: 159
     commit: 0
@@ -88,7 +88,7 @@ total:
   commit: 7689
 ---
 path: /home/runner/.x-repo/github.com/AUTOMATIC1111/stable-diffusion-webui
-collectedAt: 2027-01-01T06:43:08Z
+collectedAt: 2027-01-02T06:06:16Z
 loc:
   Python:
     code: 33308
